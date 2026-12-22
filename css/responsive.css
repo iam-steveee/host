@@ -1,0 +1,4 @@
+@media(max-width:800px){
+#app{grid-template-columns:minmax(0,1fr)}.top{display:flex;gap:12px;align-items:center;position:sticky;top:0;z-index:8;background:var(--side);color:var(--side-ink);padding:8px 12px}.top button{background:none;color:inherit}
+aside{position:fixed;z-index:12;left:0;width:min(280px,85vw);height:100dvh;transform:translateX(-100%);visibility:hidden}.nav-open aside{transform:none;visibility:visible}.nav-open #scrim{position:fixed;inset:0;z-index:11;background:#0008}
+.split{grid-template-columns:minmax(0,1fr)}button,input,select,.btn{min-height:44px}textarea,input,select{font-size:16px}.head .drop>.row{right:auto;left:0}}

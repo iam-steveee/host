@@ -1,0 +1,7 @@
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}@keyframes pulse{50%{opacity:.4}}
+html{scroll-behavior:smooth}aside{transition:transform .22s,visibility .22s}
+button,.btn,.card{transition:transform .15s,border-color .15s,background-color .15s}button:active,.btn:active{transform:scale(.97)}.card:hover{transform:translateY(-2px);border-color:var(--act)}
+.enter{animation:rise .25s}.enter .card{animation:rise .3s backwards;animation-delay:calc(var(--i)*40ms)}.drop[open]>.row,#msg:not(:empty),.editor>*,.grid>.empty{animation:rise .18s}
+dialog{opacity:0;transform:translateY(10px);transition:opacity .18s,transform .18s,overlay .18s allow-discrete,display .18s allow-discrete}dialog[open]{opacity:1;transform:none}@starting-style{dialog[open]{opacity:0;transform:translateY(10px)}}
+.skeleton{height:90px;border-radius:12px;background:var(--line);margin-bottom:14px;animation:pulse 1.2s infinite}
+@media(prefers-reduced-motion:reduce){*,::backdrop{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
